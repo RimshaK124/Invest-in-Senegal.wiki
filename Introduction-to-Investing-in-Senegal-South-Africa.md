@@ -37,13 +37,13 @@ The government has launched the Digital Senegal Plan to enhance digital transfor
 
 South Africa’s Economic Reconstruction and Recovery Plan
 The Economic Reconstruction and Recovery Plan aims to support the recovery from the COVID-19 pandemic by investing in infrastructure, energy, industrialization, and employment. The establishment of the InvestSA One Stop Shop and the promotion of Special Economic Zones (SEZs) are part of the initiatives to attract and retain investment.
-
-How to Invest in Senegal South Africa with SaneGroup?
-
+## How to Invest in Senegal South Africa with SaneGroup?
 Navigating the local market, regulations, and culture can be challenging. That’s where SaneGroup comes in.
 
-SaneGroup’s Services Overview
+SaneGroup’s Investements opportunities Overview
+
 SaneGroup specializes in helping foreign businesses enter and succeed in Senegal South Africa. They offer services such as market research, business planning, legal advice, tax compliance, accounting, recruitment, and training.
+
 SaneGroup is involved in several major projects in the region, including the hospitality investment in Senegal,invest in plam oil  and the assisting clients to establish and grow their businesses successfully.
 
 Conclusion
