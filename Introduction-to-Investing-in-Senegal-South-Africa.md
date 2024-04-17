@@ -44,7 +44,7 @@ SaneGroup’s Investements opportunities Overview
 
 SaneGroup specializes in helping foreign businesses enter and succeed in Senegal South Africa. They offer services such as market research, business planning, legal advice, tax compliance, accounting, recruitment, and training.
 
-SaneGroup is involved in several major projects in the region, including the hospitality investment in Senegal,invest in plam oil  and the assisting clients to establish and grow their businesses successfully.
+SaneGroup is involved in several major projects in the region, including the [Hospitality investment in Senegal](https://sanegroup.ca/hospitality-investement-senegal-project/),[invest in plam oil](https://sanegroup.ca/invest-in-palm-oil/)  and the assisting clients to establish and grow their businesses successfully.
 
 Conclusion
 
