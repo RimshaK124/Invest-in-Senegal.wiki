@@ -19,7 +19,7 @@ With diverse sectors ripe for investment, here are some of the most promising ar
 ### Energy Sector
 The development of the Tortue-Ahmeyim gas field in Senegal is set to start production in 2023, with expected revenues of up to $10 billion annually.
 
-### Infrastru### cture and Transport
+### Infrastructure and Transport
 The construction of the Dakar Regional Express Train (TER) and the expansion of the Port of Dakar are key projects aimed at enhancing connectivity and logistics in Senegal.
 
 ### Agriculture and Tourism
@@ -37,6 +37,7 @@ The government has launched the Digital Senegal Plan to enhance digital transfor
 
 ### South Africa’s Economic Reconstruction and Recovery Plan
 The Economic Reconstruction and Recovery Plan aims to support the recovery from the COVID-19 pandemic by investing in infrastructure, energy, industrialization, and employment. The establishment of the InvestSA One Stop Shop and the promotion of Special Economic Zones (SEZs) are part of the initiatives to attract and retain investment.
+
 ## How to Invest in Senegal South Africa with SaneGroup?
 Navigating the local market, regulations, and culture can be challenging. That’s where SaneGroup comes in.
 
@@ -44,9 +45,9 @@ SaneGroup’s Investements opportunities Overview
 
 SaneGroup specializes in helping foreign businesses enter and succeed in Senegal South Africa. They offer services such as market research, business planning, legal advice, tax compliance, accounting, recruitment, and training.
 
-SaneGroup is involved in several major projects in the region, including the [Hospitality investment in Senegal](https://sanegroup.ca/hospitality-investement-senegal-project/),[invest in plam oil](https://sanegroup.ca/invest-in-palm-oil/)  and the assisting clients to establish and grow their businesses successfully.
+SaneGroup is involved in several major projects in the region, including the [Hospitality investment in Senegal]and The main SaneGroup Projects is  (https://sanegroup.ca/hospitality-investement-senegal-project/),  [invest in plam oil](https://sanegroup.ca/invest-in-palm-oil/)  and the assisting clients to establish and grow their businesses successfully.
 
-Conclusion
+### **Conclusion**
 
 Senegal South Africa offers a wealth of investment opportunities across various sectors, backed by supportive government initiatives and facilitated by experts like SaneGroup. Whether you are an entrepreneur or an investor, Senegal South Africa is a promising destination to grow your business and investments.
 [sane Group ](https://sanegroup.ca/)
